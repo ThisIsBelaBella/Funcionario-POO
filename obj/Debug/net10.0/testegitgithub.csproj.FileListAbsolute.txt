@@ -1,0 +1,14 @@
+C:\Users\cbela\Desktop\VSCODE\C#\001\testegitgithub\bin\Debug\net10.0\testegitgithub.exe
+C:\Users\cbela\Desktop\VSCODE\C#\001\testegitgithub\bin\Debug\net10.0\testegitgithub.deps.json
+C:\Users\cbela\Desktop\VSCODE\C#\001\testegitgithub\bin\Debug\net10.0\testegitgithub.runtimeconfig.json
+C:\Users\cbela\Desktop\VSCODE\C#\001\testegitgithub\bin\Debug\net10.0\testegitgithub.dll
+C:\Users\cbela\Desktop\VSCODE\C#\001\testegitgithub\bin\Debug\net10.0\testegitgithub.pdb
+C:\Users\cbela\Desktop\VSCODE\C#\001\testegitgithub\obj\Debug\net10.0\testegitgithub.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cbela\Desktop\VSCODE\C#\001\testegitgithub\obj\Debug\net10.0\testegitgithub.AssemblyInfoInputs.cache
+C:\Users\cbela\Desktop\VSCODE\C#\001\testegitgithub\obj\Debug\net10.0\testegitgithub.AssemblyInfo.cs
+C:\Users\cbela\Desktop\VSCODE\C#\001\testegitgithub\obj\Debug\net10.0\testegitgithub.csproj.CoreCompileInputs.cache
+C:\Users\cbela\Desktop\VSCODE\C#\001\testegitgithub\obj\Debug\net10.0\testegitgithub.dll
+C:\Users\cbela\Desktop\VSCODE\C#\001\testegitgithub\obj\Debug\net10.0\refint\testegitgithub.dll
+C:\Users\cbela\Desktop\VSCODE\C#\001\testegitgithub\obj\Debug\net10.0\testegitgithub.pdb
+C:\Users\cbela\Desktop\VSCODE\C#\001\testegitgithub\obj\Debug\net10.0\testegitgithub.genruntimeconfig.cache
+C:\Users\cbela\Desktop\VSCODE\C#\001\testegitgithub\obj\Debug\net10.0\ref\testegitgithub.dll
